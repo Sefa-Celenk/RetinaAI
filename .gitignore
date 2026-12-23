@@ -1,0 +1,14 @@
+.retina/
+.env
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+*.pth
+*.keras
+*.h5
+*.npz
+*.zip
+*.ipynb
+Retina_AI_Codex_Proje_Raporu.pdf
+test_images/
